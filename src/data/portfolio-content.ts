@@ -1,5 +1,13 @@
 export type Locale = "pt" | "en";
 
+export type StackCategoryId =
+  | "frontend"
+  | "styling"
+  | "ecommerce"
+  | "backend"
+  | "tools"
+  | "personal";
+
 export type CaseStudy = {
   slug: string;
   title: string;
@@ -22,6 +30,14 @@ type PortfolioContent = {
     experience: string;
     stack: string;
     contact: string;
+  };
+  ui: {
+    openMenu: string;
+    closeMenu: string;
+    languageLabel: string;
+    githubProfile: string;
+    linkedinProfile: string;
+    projectCoverAlt: (name: string) => string;
   };
   hero: {
     title: string;
@@ -46,16 +62,32 @@ type PortfolioContent = {
       projectUrl?: string;
       codeUrl?: string;
       note: string;
+      inProgress?: boolean;
     }>;
     viewProject: string;
     viewCode: string;
     privateCode: string;
+    inProgress: string;
   };
   caseStudies: {
     title: string;
     intro: string;
     readMore: string;
     confidentiality: string;
+    label: string;
+    notFound: string;
+    backToPortfolio: string;
+    viewOtherProjects: string;
+    sections: {
+      context: string;
+      problem: string;
+      challenge: string;
+      contribution: string;
+      solution: string;
+      technicalDecisions: string;
+      learnings: string;
+      technologies: string;
+    };
   };
   experience: {
     title: string;
@@ -70,27 +102,45 @@ type PortfolioContent = {
   };
   stack: {
     title: string;
-    categories: Array<{ name: string; items: string[] }>;
+    categories: Array<{ id: StackCategoryId; name: string; items: string[] }>;
+  };
+  brands: {
+    title: string;
+    intro: string;
+    groups: Array<{ platform: string; context?: string; items: string[] }>;
   };
   education: {
     title: string;
-    items: string[];
+    visitSite: string;
+    items: Array<{ name: string; detail: string; url?: string }>;
   };
   contact: {
     title: string;
     description: string;
     ctaEmail: string;
+    ctaWhatsApp: string;
     ctaLinkedIn: string;
     ctaGitHub: string;
   };
   footer: string;
 };
 
+export const links = {
+  email: "rafafriedel9@gmail.com",
+  github: "https://github.com/rafafriedel",
+  linkedin: "https://www.linkedin.com/in/rafael-friedel/",
+  whatsapp: "/api/whatsapp",
+  resume: {
+    pt: "/cv-rafael-friedel-pt.pdf",
+    en: "/cv-rafael-friedel-en.pdf",
+  },
+} as const;
+
 export const caseStudiesByLocale: Record<Locale, CaseStudy[]> = {
   pt: [
     {
       slug: "headless-checkout-cross-channel-consistency",
-      title: "Headless Checkout & Cross-Channel Consistency",
+      title: "Checkout headless e consistência entre canais",
       summary:
         "Como sustentar consistência de comportamento em fluxos de checkout com variações por canal.",
       context:
@@ -108,7 +158,7 @@ export const caseStudiesByLocale: Record<Locale, CaseStudy[]> = {
         "Isolar customizações específicas por canal para reduzir acoplamento.",
         "Priorizar legibilidade e previsibilidade de estado em telas sensíveis.",
       ],
-      technologies: ["React.js", "TypeScript", "VTEX IO", "REST APIs"],
+      technologies: ["React.js", "TypeScript", "VTEX IO", "APIs REST"],
       learnings: [
         "Consistência de contratos reduz retrabalho em times distribuídos.",
         "Fluxos críticos exigem observabilidade e tratamento explícito de exceções.",
@@ -116,7 +166,7 @@ export const caseStudiesByLocale: Record<Locale, CaseStudy[]> = {
     },
     {
       slug: "progressive-javascript-to-typescript-migration",
-      title: "Progressive JavaScript to TypeScript Migration",
+      title: "Migração progressiva de JavaScript para TypeScript",
       summary:
         "Migração incremental de módulos legados para TypeScript sem interromper entregas.",
       context:
@@ -142,7 +192,7 @@ export const caseStudiesByLocale: Record<Locale, CaseStudy[]> = {
     },
     {
       slug: "reusable-components-enterprise-applications",
-      title: "Reusable Components in Enterprise Applications",
+      title: "Componentes reutilizáveis em aplicações corporativas",
       summary:
         "Evolução de componentes reutilizáveis para múltiplos canais de e-commerce.",
       context:
@@ -160,7 +210,7 @@ export const caseStudiesByLocale: Record<Locale, CaseStudy[]> = {
         "Concentrar customizações em pontos previsíveis de extensão.",
         "Reforçar reutilização com foco em consistência de UX.",
       ],
-      technologies: ["React.js", "TypeScript", "Figma", "REST APIs"],
+      technologies: ["React.js", "TypeScript", "Figma", "APIs REST"],
       learnings: [
         "Reuso eficiente depende de contratos claros e versionamento consciente.",
         "Consistência entre canais melhora manutenção e experiência final.",
@@ -252,21 +302,29 @@ export const caseStudiesByLocale: Record<Locale, CaseStudy[]> = {
 export const portfolioContent: Record<Locale, PortfolioContent> = {
   pt: {
     nav: {
-      home: "Home",
+      home: "Início",
       about: "Sobre",
       projects: "Projetos",
       experience: "Experiência",
-      stack: "Tech Stack",
+      stack: "Tecnologias",
       contact: "Contato",
     },
+    ui: {
+      openMenu: "Abrir menu",
+      closeMenu: "Fechar menu",
+      languageLabel: "Idioma",
+      githubProfile: "Perfil no GitHub",
+      linkedinProfile: "Perfil no LinkedIn",
+      projectCoverAlt: (name) => `Capa do projeto ${name}`,
+    },
     hero: {
-      title: "Front-End Engineer building scalable digital experiences.",
+      title: "Desenvolvedor Front-End criando experiências digitais escaláveis.",
       subtitle:
         "Desenvolvedor especializado em React, TypeScript e aplicações web, com experiência em projetos corporativos, e-commerce e integrações.",
       location: "Blumenau, Brasil",
       availability: "Disponível para novas oportunidades remotas",
-      viewProjects: "View Projects",
-      downloadResume: "Download Resume",
+      viewProjects: "Ver projetos",
+      downloadResume: "Baixar currículo",
     },
     about: {
       title: "Sobre mim",
@@ -281,76 +339,111 @@ export const portfolioContent: Record<Locale, PortfolioContent> = {
       title: "Projetos em destaque",
       items: [
         {
+          name: "CarDetail",
+          description:
+            "Agenda para uma estética automotiva: clientes reservam pelo celular e o administrador gerencia serviços e atendimentos. Controle de capacidade da agenda, login com sessão segura e aviso de novas reservas pela API oficial do WhatsApp.",
+          category: "Projeto para cliente",
+          technologies: [
+            "Java 21",
+            "Spring Boot",
+            "Spring Security",
+            "PostgreSQL",
+            "Next.js",
+            "TypeScript",
+            "PWA",
+            "Docker",
+          ],
+          image: "/projects/cardetail-cover.svg",
+          codeUrl: "https://github.com/rafafriedel/cardetail",
+          note: "Em desenvolvimento para um cliente real.",
+          inProgress: true,
+        },
+        {
           name: "BarberManager",
           description:
-            "Aplicação para gestão de agenda e fluxo operacional com foco em experiência de uso e organização de interface.",
-          category: "Web Application",
-          technologies: ["React.js", "TypeScript", "Node.js"],
+            "Sistema de gestão para barbearias: clientes, barbeiros, serviços, agendamentos, pagamentos e comissões. API REST em camadas com autenticação JWT e front-end em React.",
+          category: "Projeto acadêmico",
+          technologies: [
+            "React",
+            "TypeScript",
+            "TanStack Query",
+            "Node.js",
+            "Express",
+            "Prisma",
+            "MySQL",
+            "Vitest",
+          ],
           image: "/projects/barbermanager-cover.svg",
-          note: "Detalhes públicos limitados.",
+          codeUrl: "https://github.com/rafafriedel/barber-manager",
+          note: "Desenvolvido na disciplina Fábrica de Software (Uniasselvi).",
         },
         {
-          name: "E-commerce Headless",
+          name: "Este portfólio",
           description:
-            "Estrutura de front-end para jornadas de compra com integração de serviços e foco em consistência entre canais.",
-          category: "E-commerce",
-          technologies: ["React.js", "VTEX IO", "FastStore"],
+            "Site bilíngue (PT/EN) com estudos de caso, currículo em PDF gerado por script e contato por WhatsApp sem expor o número no código.",
+          category: "Projeto pessoal",
+          technologies: ["Next.js", "React", "TypeScript", "Tailwind CSS", "Vercel"],
+          image: "/projects/portfolio-cover.svg",
+          codeUrl: "https://github.com/rafafriedel/portfolio",
+          note: "Código aberto.",
+        },
+        {
+          name: "E-commerce Samsung",
+          description:
+            "Evolução e sustentação de sites da Samsung pela Cadastra (Samsung Member, SamShop, Shop e Estudiantes): componentes compartilhados entre canais e customizações de checkout headless.",
+          category: "E-commerce corporativo",
+          technologies: ["React.js", "TypeScript", "VTEX IO", "FastStore"],
           image: "/projects/ecommerce-headless-cover.svg",
-          note: "Projeto corporativo com contexto público resumido.",
-        },
-        {
-          name: "SaaS Dashboard",
-          description:
-            "Interface de dashboard orientada a produtividade, componentes reutilizáveis e leitura rápida de dados.",
-          category: "SaaS",
-          technologies: ["Next.js", "TypeScript", "Tailwind CSS"],
-          image: "/projects/saas-dashboard-cover.svg",
-          note: "Estudo de interface e arquitetura de UI.",
+          note: "Projeto corporativo: detalhes internos omitidos.",
         },
       ],
-      viewProject: "Visualizar projeto",
+      viewProject: "Ver projeto",
       viewCode: "Ver código",
-      privateCode: "Código não público",
+      privateCode: "Código privado",
+      inProgress: "Em desenvolvimento",
     },
     caseStudies: {
-      title: "Case studies",
+      title: "Estudos de caso",
       intro:
         "Estudos baseados em atividades reais, com foco técnico e confidencialidade de projetos corporativos.",
       readMore: "Ver estudo completo",
       confidentiality:
         "Observação: informações sensíveis e dados internos foram omitidos para preservar confidencialidade.",
+      label: "Estudo de caso",
+      notFound: "Estudo não encontrado.",
+      backToPortfolio: "Voltar ao portfólio",
+      viewOtherProjects: "Ver outros projetos",
+      sections: {
+        context: "Contexto",
+        problem: "Problema",
+        challenge: "Desafio técnico",
+        contribution: "Minha contribuição",
+        solution: "Solução implementada",
+        technicalDecisions: "Decisões técnicas",
+        learnings: "Aprendizados",
+        technologies: "Tecnologias",
+      },
     },
     experience: {
       title: "Experiência profissional",
       items: [
         {
           company: "Cadastra",
-          role: "Front-End Developer",
+          role: "Desenvolvedor Front-End",
           period: "Novembro/2024 – Atual",
           model: "Remoto",
           responsibilities: [
-            "Evolução e sustentação de plataformas de e-commerce para cliente enterprise.",
+            "Evolução e sustentação das plataformas de e-commerce da Samsung.",
             "Desenvolvimento com React.js, TypeScript e VTEX IO.",
             "Evolução de componentes compartilhados e integrações em checkout headless.",
-            "Refatoração, modernização e resolução de problemas de performance e consistência.",
+            "Refatoração de JavaScript para TypeScript e resolução de problemas de performance e consistência de dados.",
+            "Participação em code reviews.",
           ],
-          technologies: ["React.js", "TypeScript", "VTEX IO", "FastStore", "REST APIs"],
+          technologies: ["React.js", "TypeScript", "VTEX IO", "FastStore", "APIs REST"],
         },
         {
-          company: "ED3 Digital",
-          role: "Front-End Developer Pleno",
-          period: "Junho/2023 – Setembro/2024",
-          model: "Remoto",
-          responsibilities: [
-            "Construção de componentes reutilizáveis com React.js e TypeScript.",
-            "Implementação de interfaces responsivas a partir de Figma.",
-            "Integração com APIs REST e manutenção de aplicações em produção.",
-          ],
-          technologies: ["React.js", "TypeScript", "REST APIs", "Docker"],
-        },
-        {
-          company: "B8One",
-          role: "Front-End Developer Freelancer",
+          company: "B8one",
+          role: "Desenvolvedor Front-End Freelancer",
           period: "Julho/2024 – Novembro/2024",
           model: "Remoto",
           responsibilities: [
@@ -359,41 +452,112 @@ export const portfolioContent: Record<Locale, PortfolioContent> = {
           ],
           technologies: ["Deco.cx", "React.js", "TypeScript"],
         },
+        {
+          company: "ED3 Digital",
+          role: "Desenvolvedor Front-End Pleno",
+          period: "Junho/2023 – Setembro/2024",
+          model: "Remoto",
+          responsibilities: [
+            "Construção de componentes reutilizáveis com React.js e TypeScript.",
+            "Implementação de interfaces responsivas a partir de Figma.",
+            "Integração com APIs REST e manutenção de aplicações em produção.",
+            "Uso de Docker em ambientes de desenvolvimento.",
+          ],
+          technologies: ["React.js", "TypeScript", "APIs REST", "Docker"],
+        },
       ],
     },
     stack: {
-      title: "Tech stack",
+      title: "Tecnologias",
       categories: [
         {
+          id: "frontend",
           name: "Front-End",
           items: ["React.js", "Next.js", "TypeScript", "JavaScript", "HTML5", "CSS3"],
         },
         {
-          name: "Styling",
-          items: ["Tailwind CSS", "Stitches", "Styled Components"],
+          id: "styling",
+          name: "Estilização",
+          items: ["Tailwind CSS", "Styled Components", "Stitches"],
         },
-        { name: "E-commerce", items: ["VTEX IO", "FastStore", "Deco.cx"] },
-        { name: "Back-End", items: ["Node.js", "APIs REST"] },
-        { name: "Ferramentas", items: ["Git", "Docker", "Figma"] },
+        { id: "ecommerce", name: "E-commerce", items: ["VTEX IO", "FastStore", "Deco.cx"] },
+        { id: "backend", name: "Back-End e integrações", items: ["Node.js", "APIs REST"] },
+        { id: "tools", name: "Ferramentas", items: ["Git", "Docker", "Figma", "WordPress"] },
+        {
+          id: "personal",
+          name: "Em projetos pessoais e acadêmicos",
+          items: [
+            "Java",
+            "Spring Boot",
+            "Spring Security",
+            "PostgreSQL",
+            "Express",
+            "Prisma",
+            "MySQL",
+            "Zod",
+            "JWT",
+            "Vitest",
+            "Jest",
+            "Testing Library",
+            "TanStack Query",
+            "React Router",
+            "Vite",
+            "PWA",
+          ],
+        },
+      ],
+    },
+    brands: {
+      title: "Marcas em que atuei",
+      intro:
+        "Projetos entregues ou mantidos nas empresas em que trabalhei (Cadastra, ED3 Digital e B8one), separados por plataforma.",
+      groups: [
+        {
+          platform: "Samsung",
+          context: "Sites da Samsung, pela Cadastra",
+          items: ["Samsung Member", "Samsung SamShop", "Samsung Shop", "Samsung Estudiantes"],
+        },
+        {
+          platform: "VTEX IO",
+          items: ["Malwee", "Tommy Hilfiger", "Calvin Klein", "Cartier", "Creamy", "Skelt"],
+        },
+        { platform: "VTEX CMS", items: ["A.Niemeyer"] },
+        { platform: "VTEX FastStore", items: ["NoaNatural", "Kappesberg"] },
+        { platform: "Deco.cx", items: ["Wine", "Dental Partner"] },
+        { platform: "WordPress", items: ["Lapefer", "Talenses"] },
       ],
     },
     education: {
       title: "Formação",
+      visitSite: "Visitar site",
       items: [
-        "Ciência da Computação — Uniasselvi (em andamento)",
-        "Trybe — Formação Full Stack Web Developer",
-        "+Devs2Blu — Formação Java + Angular",
+        {
+          name: "Uniasselvi",
+          detail: "Bacharelado em Ciência da Computação (em andamento)",
+          url: "https://www.uniasselvi.edu.br/",
+        },
+        {
+          name: "Trybe",
+          detail: "Formação Full Stack Web Developer (mais de 1.500 horas)",
+          url: "https://betrybe.com/",
+        },
+        {
+          name: "+Devs2Blu",
+          detail: "Formação Java + Angular",
+          url: "https://www.devs2blu.com.br/",
+        },
       ],
     },
     contact: {
-      title: "Let's build something great together.",
+      title: "Vamos construir algo juntos?",
       description:
-        "Aberto para oportunidades remotas e projetos que exijam engenharia front-end sólida e colaboração com times de produto.",
+        "Aberto a oportunidades remotas e a projetos que precisem de engenharia front-end sólida e colaboração com times de produto.",
       ctaEmail: "Enviar e-mail",
+      ctaWhatsApp: "Conversar no WhatsApp",
       ctaLinkedIn: "LinkedIn",
       ctaGitHub: "GitHub",
     },
-    footer: "Rafael Friedel — Front-End Engineer",
+    footer: "Rafael Friedel — Desenvolvedor Front-End",
   },
   en: {
     nav: {
@@ -404,58 +568,98 @@ export const portfolioContent: Record<Locale, PortfolioContent> = {
       stack: "Tech Stack",
       contact: "Contact",
     },
+    ui: {
+      openMenu: "Open menu",
+      closeMenu: "Close menu",
+      languageLabel: "Language",
+      githubProfile: "GitHub profile",
+      linkedinProfile: "LinkedIn profile",
+      projectCoverAlt: (name) => `${name} project cover`,
+    },
     hero: {
-      title: "Front-End Engineer building scalable digital experiences.",
+      title: "Front-End Developer building scalable digital experiences.",
       subtitle:
         "Developer specialized in React, TypeScript, and web applications, with experience in corporate projects, e-commerce, and integrations.",
       location: "Blumenau, Brazil",
       availability: "Open to new remote opportunities",
-      viewProjects: "View Projects",
-      downloadResume: "Download Resume",
+      viewProjects: "View projects",
+      downloadResume: "Download resume",
     },
     about: {
       title: "About me",
       points: [
         "Hands-on experience building front-end solutions for enterprise and e-commerce applications.",
-        "Strong track record with reusable components, API integrations, and production application evolution.",
+        "Work on reusable components, API integrations, and the evolution of applications in production.",
         "Experience with headless checkout, cross-channel consistency, and JavaScript-to-TypeScript refactoring.",
-        "Continuous focus on application architecture, performance, and code quality.",
+        "Ongoing interest in application architecture, performance, and code quality.",
       ],
     },
     projects: {
       title: "Featured projects",
       items: [
         {
+          name: "CarDetail",
+          description:
+            "Booking app for a car detailing business: customers book from their phones and the admin manages services and appointments. Schedule capacity control, secure session login, and new-booking alerts through the official WhatsApp API.",
+          category: "Client project",
+          technologies: [
+            "Java 21",
+            "Spring Boot",
+            "Spring Security",
+            "PostgreSQL",
+            "Next.js",
+            "TypeScript",
+            "PWA",
+            "Docker",
+          ],
+          image: "/projects/cardetail-cover.svg",
+          codeUrl: "https://github.com/rafafriedel/cardetail",
+          note: "In development for a real client.",
+          inProgress: true,
+        },
+        {
           name: "BarberManager",
           description:
-            "Scheduling and operational management application focused on usability and clean UI organization.",
-          category: "Web Application",
-          technologies: ["React.js", "TypeScript", "Node.js"],
+            "Management system for barbershops: clients, barbers, services, appointments, payments, and commissions. Layered REST API with JWT authentication and a React front end.",
+          category: "Academic project",
+          technologies: [
+            "React",
+            "TypeScript",
+            "TanStack Query",
+            "Node.js",
+            "Express",
+            "Prisma",
+            "MySQL",
+            "Vitest",
+          ],
           image: "/projects/barbermanager-cover.svg",
-          note: "Limited public details available.",
+          codeUrl: "https://github.com/rafafriedel/barber-manager",
+          note: "Built for the Software Factory course (Uniasselvi).",
         },
         {
-          name: "E-commerce Headless",
+          name: "This portfolio",
           description:
-            "Front-end structure for commerce journeys with service integration and cross-channel consistency focus.",
-          category: "E-commerce",
-          technologies: ["React.js", "VTEX IO", "FastStore"],
+            "Bilingual (PT/EN) site with case studies, a script-generated PDF resume, and WhatsApp contact without exposing the number in the code.",
+          category: "Personal project",
+          technologies: ["Next.js", "React", "TypeScript", "Tailwind CSS", "Vercel"],
+          image: "/projects/portfolio-cover.svg",
+          codeUrl: "https://github.com/rafafriedel/portfolio",
+          note: "Open source.",
+        },
+        {
+          name: "Samsung E-commerce",
+          description:
+            "Evolution and support of Samsung sites through Cadastra (Samsung Member, SamShop, Shop, and Estudiantes): components shared across channels and headless checkout customizations.",
+          category: "Enterprise e-commerce",
+          technologies: ["React.js", "TypeScript", "VTEX IO", "FastStore"],
           image: "/projects/ecommerce-headless-cover.svg",
-          note: "Enterprise project with summarized public context.",
-        },
-        {
-          name: "SaaS Dashboard",
-          description:
-            "Dashboard interface designed for productivity, reusable UI blocks, and fast data readability.",
-          category: "SaaS",
-          technologies: ["Next.js", "TypeScript", "Tailwind CSS"],
-          image: "/projects/saas-dashboard-cover.svg",
-          note: "UI and architecture study project.",
+          note: "Enterprise project: internal details omitted.",
         },
       ],
       viewProject: "View project",
       viewCode: "View code",
       privateCode: "Private codebase",
+      inProgress: "In development",
     },
     caseStudies: {
       title: "Case studies",
@@ -464,6 +668,20 @@ export const portfolioContent: Record<Locale, PortfolioContent> = {
       readMore: "Read full case study",
       confidentiality:
         "Note: sensitive information and internal data were intentionally omitted.",
+      label: "Case study",
+      notFound: "Case study not found.",
+      backToPortfolio: "Back to portfolio",
+      viewOtherProjects: "View other projects",
+      sections: {
+        context: "Context",
+        problem: "Problem",
+        challenge: "Technical challenge",
+        contribution: "My contribution",
+        solution: "Implemented solution",
+        technicalDecisions: "Technical decisions",
+        learnings: "Learnings",
+        technologies: "Technologies",
+      },
     },
     experience: {
       title: "Professional experience",
@@ -474,12 +692,24 @@ export const portfolioContent: Record<Locale, PortfolioContent> = {
           period: "November 2024 – Present",
           model: "Remote",
           responsibilities: [
-            "E-commerce platform evolution and support for an enterprise client.",
+            "Evolution and support of Samsung's e-commerce platforms.",
             "Feature development with React.js, TypeScript, and VTEX IO.",
             "Shared component evolution and headless checkout integrations.",
-            "Refactoring and troubleshooting in performance and data-consistency scenarios.",
+            "JavaScript-to-TypeScript refactoring and troubleshooting of performance and data-consistency issues.",
+            "Participation in code reviews.",
           ],
           technologies: ["React.js", "TypeScript", "VTEX IO", "FastStore", "REST APIs"],
+        },
+        {
+          company: "B8one",
+          role: "Freelance Front-End Developer",
+          period: "July 2024 – November 2024",
+          model: "Remote",
+          responsibilities: [
+            "Storefront development with Deco.cx.",
+            "Reusable component creation and UI customization.",
+          ],
+          technologies: ["Deco.cx", "React.js", "TypeScript"],
         },
         {
           company: "ED3 Digital",
@@ -490,19 +720,9 @@ export const portfolioContent: Record<Locale, PortfolioContent> = {
             "Reusable component development with React.js and TypeScript.",
             "Responsive interface implementation from Figma.",
             "REST API integrations and production maintenance.",
+            "Docker in development environments.",
           ],
           technologies: ["React.js", "TypeScript", "REST APIs", "Docker"],
-        },
-        {
-          company: "B8One",
-          role: "Front-End Developer Freelancer",
-          period: "July 2024 – November 2024",
-          model: "Remote",
-          responsibilities: [
-            "Storefront development with Deco.cx.",
-            "Reusable component creation and UI customization.",
-          ],
-          technologies: ["Deco.cx", "React.js", "TypeScript"],
         },
       ],
     },
@@ -510,24 +730,81 @@ export const portfolioContent: Record<Locale, PortfolioContent> = {
       title: "Tech stack",
       categories: [
         {
+          id: "frontend",
           name: "Front-End",
           items: ["React.js", "Next.js", "TypeScript", "JavaScript", "HTML5", "CSS3"],
         },
         {
+          id: "styling",
           name: "Styling",
-          items: ["Tailwind CSS", "Stitches", "Styled Components"],
+          items: ["Tailwind CSS", "Styled Components", "Stitches"],
         },
-        { name: "E-commerce", items: ["VTEX IO", "FastStore", "Deco.cx"] },
-        { name: "Back-End", items: ["Node.js", "REST APIs"] },
-        { name: "Tools", items: ["Git", "Docker", "Figma"] },
+        { id: "ecommerce", name: "E-commerce", items: ["VTEX IO", "FastStore", "Deco.cx"] },
+        { id: "backend", name: "Back-End & Integrations", items: ["Node.js", "REST APIs"] },
+        { id: "tools", name: "Tools", items: ["Git", "Docker", "Figma", "WordPress"] },
+        {
+          id: "personal",
+          name: "In personal and academic projects",
+          items: [
+            "Java",
+            "Spring Boot",
+            "Spring Security",
+            "PostgreSQL",
+            "Express",
+            "Prisma",
+            "MySQL",
+            "Zod",
+            "JWT",
+            "Vitest",
+            "Jest",
+            "Testing Library",
+            "TanStack Query",
+            "React Router",
+            "Vite",
+            "PWA",
+          ],
+        },
+      ],
+    },
+    brands: {
+      title: "Brands I've worked on",
+      intro:
+        "Projects delivered or maintained at the companies I worked for (Cadastra, ED3 Digital, and B8one), grouped by platform.",
+      groups: [
+        {
+          platform: "Samsung",
+          context: "Samsung sites, through Cadastra",
+          items: ["Samsung Member", "Samsung SamShop", "Samsung Shop", "Samsung Estudiantes"],
+        },
+        {
+          platform: "VTEX IO",
+          items: ["Malwee", "Tommy Hilfiger", "Calvin Klein", "Cartier", "Creamy", "Skelt"],
+        },
+        { platform: "VTEX CMS", items: ["A.Niemeyer"] },
+        { platform: "VTEX FastStore", items: ["NoaNatural", "Kappesberg"] },
+        { platform: "Deco.cx", items: ["Wine", "Dental Partner"] },
+        { platform: "WordPress", items: ["Lapefer", "Talenses"] },
       ],
     },
     education: {
       title: "Education",
+      visitSite: "Visit website",
       items: [
-        "Computer Science — Uniasselvi (in progress)",
-        "Trybe — Full Stack Web Developer Program",
-        "+Devs2Blu — Java + Angular Program",
+        {
+          name: "Uniasselvi",
+          detail: "B.Sc. in Computer Science (in progress)",
+          url: "https://www.uniasselvi.edu.br/",
+        },
+        {
+          name: "Trybe",
+          detail: "Full Stack Web Developer Program (1,500+ hours)",
+          url: "https://betrybe.com/",
+        },
+        {
+          name: "+Devs2Blu",
+          detail: "Java + Angular Program",
+          url: "https://www.devs2blu.com.br/",
+        },
       ],
     },
     contact: {
@@ -535,10 +812,11 @@ export const portfolioContent: Record<Locale, PortfolioContent> = {
       description:
         "Open to remote opportunities and product-focused teams that value strong front-end engineering.",
       ctaEmail: "Send email",
+      ctaWhatsApp: "Chat on WhatsApp",
       ctaLinkedIn: "LinkedIn",
       ctaGitHub: "GitHub",
     },
-    footer: "Rafael Friedel — Front-End Engineer",
+    footer: "Rafael Friedel — Front-End Developer",
   },
 };
 
