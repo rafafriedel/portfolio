@@ -1,36 +1,40 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Portfólio Profissional — Rafael Friedel
 
-## Getting Started
+Portfólio em Next.js com foco em posicionamento como Front-End Engineer, com versão bilíngue (PT/EN), estudos de caso e experiência em e-commerce corporativo.
 
-First, run the development server:
+## Como rodar
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Acesse: http://localhost:3000
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Estrutura principal
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- `src/app/page.tsx`: entrada da home
+- `src/components/portfolio/portfolio-page.tsx`: UI principal do portfólio
+- `src/app/case-studies/[slug]/page.tsx`: páginas de case studies
+- `src/components/portfolio/case-study-page.tsx`: layout dos estudos de caso
+- `src/data/portfolio-content.ts`: conteúdo PT/EN centralizado
+- `src/app/layout.tsx`: metadata + Open Graph
+- `src/app/sitemap.ts` e `src/app/robots.ts`: SEO técnico
+- `public/projects/*.svg`: capas visuais de projetos
+- `public/cv-rafael-friedel-pt.pdf`: currículo PT-BR para download
+- `public/cv-rafael-friedel-en.pdf`: currículo EN para download
 
-## Learn More
+## Build e lint
 
-To learn more about Next.js, take a look at the following resources:
+```bash
+npm run build
+npm run lint
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Utilitário
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Para regenerar os PDFs a partir dos arquivos `.txt`:
 
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+```bash
+npm run generate:cv-pdf
+```
