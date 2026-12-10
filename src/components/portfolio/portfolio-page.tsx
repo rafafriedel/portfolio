@@ -364,7 +364,7 @@ export function PortfolioPage() {
 
           <div className="mt-7 flex flex-wrap gap-3">
             <a
-              href="mailto:rafael.friedel.dev@gmail.com"
+              href="mailto:rafafriedel9@gmail.com"
               className="inline-flex items-center gap-2 rounded-full bg-white text-black px-4 py-2.5 text-sm font-medium transition hover:opacity-90"
             >
               <Mail size={15} />
