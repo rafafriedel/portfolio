@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
+import { siteUrl } from "@/lib/site";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -13,7 +14,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://portfolio-rafael-friedel.vercel.app"),
+  metadataBase: new URL(siteUrl),
   title: "Rafael Friedel | Desenvolvedor Front-End",
   description:
     "Portfólio de Rafael Friedel, desenvolvedor Front-End com foco em React, TypeScript, e-commerce (VTEX IO, FastStore) e integrações com APIs.",
@@ -31,7 +32,7 @@ export const metadata: Metadata = {
     title: "Rafael Friedel | Desenvolvedor Front-End",
     description:
       "Projetos, estudos de caso e experiência com e-commerce corporativo e desenvolvimento web.",
-    url: "https://portfolio-rafael-friedel.vercel.app",
+    url: siteUrl,
     siteName: "Rafael Friedel — Portfólio",
     locale: "pt_BR",
     alternateLocale: ["en_US"],

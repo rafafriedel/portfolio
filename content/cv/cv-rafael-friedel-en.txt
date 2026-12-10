@@ -1,7 +1,7 @@
 # RAFAEL FRIEDEL
 Front-End Developer | React · TypeScript · VTEX IO
 Blumenau, SC - Brazil | Remote
-rafafriedel9@gmail.com | linkedin.com/in/rafael-friedel | github.com/rafafriedel | portfolio-rafael-friedel.vercel.app
+rafafriedel9@gmail.com | linkedin.com/in/rafael-friedel | github.com/rafafriedel | portfolio-rafa-86be.vercel.app
 
 ## PROFESSIONAL SUMMARY
 Front-End Developer with experience building, maintaining, and evolving web applications, e-commerce platforms, and corporate solutions. Currently at Cadastra, working on Samsung's e-commerce platforms, which serve multiple sales channels. Hands-on experience with React.js, TypeScript, Node.js, VTEX IO, FastStore, Deco.cx, and headless checkout, as well as reusable components, API integrations, JavaScript-to-TypeScript refactoring, and performance and quality improvements.
