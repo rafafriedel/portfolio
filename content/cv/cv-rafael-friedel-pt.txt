@@ -4,14 +4,14 @@ Blumenau, SC - Brasil | Remoto
 rafafriedel9@gmail.com | linkedin.com/in/rafael-friedel | github.com/rafafriedel | portfolio-rafael-friedel.vercel.app
 
 ## RESUMO PROFISSIONAL
-Desenvolvedor Front-End com experiência no desenvolvimento, manutenção e evolução de aplicações web, plataformas de e-commerce e soluções corporativas. Atualmente na Cadastra, atuando nas plataformas de e-commerce da Samsung, usadas em diferentes canais de venda. Experiência com React.js, TypeScript, VTEX IO, FastStore e checkout headless, além de componentes reutilizáveis, integração com APIs, refatoração de JavaScript para TypeScript e melhorias de performance e qualidade.
+Desenvolvedor Front-End com experiência no desenvolvimento, manutenção e evolução de aplicações web, plataformas de e-commerce e soluções corporativas. Atualmente na Cadastra, atuando nas plataformas de e-commerce da Samsung, usadas em diferentes canais de venda. Experiência com React.js, TypeScript, Node.js, VTEX IO, FastStore, Deco.cx e checkout headless, além de componentes reutilizáveis, integração com APIs, refatoração de JavaScript para TypeScript e melhorias de performance e qualidade.
 
 ## EXPERIÊNCIA PROFISSIONAL
 
 ### Cadastra — Desenvolvedor Front-End
 @ Novembro/2024 – Atual | Remoto
 - Desenvolvimento, evolução e sustentação das plataformas de e-commerce da Samsung.
-- Desenvolvimento e manutenção de aplicações com React.js, TypeScript e VTEX IO.
+- Desenvolvimento e manutenção de aplicações com React.js, TypeScript, Node.js e VTEX IO.
 - Evolução de componentes compartilhados entre diferentes canais de e-commerce.
 - Desenvolvimento e manutenção de soluções de checkout com integrações e customizações headless.
 - Integração com APIs e serviços externos.
