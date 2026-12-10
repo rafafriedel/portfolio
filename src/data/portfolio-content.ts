@@ -482,7 +482,7 @@ export const portfolioContent: Record<Locale, PortfolioContent> = {
         },
         { id: "ecommerce", name: "E-commerce", items: ["VTEX IO", "FastStore", "Deco.cx"] },
         { id: "backend", name: "Back-End e integrações", items: ["Node.js", "APIs REST"] },
-        { id: "tools", name: "Ferramentas", items: ["Git", "Docker", "Figma", "WordPress"] },
+        { id: "tools", name: "Ferramentas", items: ["Git", "GitHub", "Bitbucket", "Jira", "Docker", "Figma", "WordPress"] },
         {
           id: "personal",
           name: "Em projetos pessoais e acadêmicos",
@@ -741,7 +741,7 @@ export const portfolioContent: Record<Locale, PortfolioContent> = {
         },
         { id: "ecommerce", name: "E-commerce", items: ["VTEX IO", "FastStore", "Deco.cx"] },
         { id: "backend", name: "Back-End & Integrations", items: ["Node.js", "REST APIs"] },
-        { id: "tools", name: "Tools", items: ["Git", "Docker", "Figma", "WordPress"] },
+        { id: "tools", name: "Tools", items: ["Git", "GitHub", "Bitbucket", "Jira", "Docker", "Figma", "WordPress"] },
         {
           id: "personal",
           name: "In personal and academic projects",

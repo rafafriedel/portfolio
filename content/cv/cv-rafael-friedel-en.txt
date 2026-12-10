@@ -67,7 +67,7 @@ Styling: Tailwind CSS, Styled Components, Stitches
 E-commerce: VTEX IO, FastStore, Deco.cx
 Back-End & Integrations: Node.js, REST APIs
 In personal projects: Java, Spring Boot, Spring Security, PostgreSQL, Express, Prisma, MySQL, Zod, JWT
-Testing & Tooling: Vitest, Jest, Testing Library, Git, Docker, Figma, Vite, WordPress
+Testing & Tooling: Vitest, Jest, Testing Library, Git, GitHub, Bitbucket, Jira, Docker, Figma, Vite, WordPress
 
 ## EDUCATION
 ### Uniasselvi — B.Sc. in Computer Science (in progress)
