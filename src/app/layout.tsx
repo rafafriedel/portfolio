@@ -14,33 +14,34 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://portfolio-rafael-friedel.vercel.app"),
-  title: "Rafael Friedel | Front-End Engineer",
+  title: "Rafael Friedel | Desenvolvedor Front-End",
   description:
-    "Front-End Engineer portfolio focused on React, TypeScript, scalable web applications, e-commerce, and API integrations.",
+    "Portfólio de Rafael Friedel, desenvolvedor Front-End com foco em React, TypeScript, e-commerce (VTEX IO, FastStore) e integrações com APIs.",
   keywords: [
     "Rafael Friedel",
-    "Front-End Engineer",
-    "Software Engineer",
+    "Desenvolvedor Front-End",
+    "Front-End Developer",
     "React.js",
     "TypeScript",
     "Next.js",
     "VTEX IO",
-    "FastStore"
+    "FastStore",
   ],
   openGraph: {
-    title: "Rafael Friedel | Front-End Engineer",
+    title: "Rafael Friedel | Desenvolvedor Front-End",
     description:
-      "Portfolio with projects, case studies, and experience in enterprise e-commerce and web engineering.",
+      "Projetos, estudos de caso e experiência com e-commerce corporativo e desenvolvimento web.",
     url: "https://portfolio-rafael-friedel.vercel.app",
-    siteName: "Rafael Friedel Portfolio",
-    locale: "en_US",
+    siteName: "Rafael Friedel — Portfólio",
+    locale: "pt_BR",
+    alternateLocale: ["en_US"],
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Rafael Friedel | Front-End Engineer",
+    title: "Rafael Friedel | Desenvolvedor Front-End",
     description:
-      "Portfolio with projects, case studies, and experience in enterprise e-commerce and web engineering.",
+      "Projetos, estudos de caso e experiência com e-commerce corporativo e desenvolvimento web.",
   },
   alternates: {
     canonical: "/",
@@ -50,7 +51,8 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html
-      lang="en"
+      lang="pt-BR"
+      suppressHydrationWarning
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col">{children}</body>
