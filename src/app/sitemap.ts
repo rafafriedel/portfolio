@@ -1,8 +1,9 @@
 import type { MetadataRoute } from "next";
 import { caseStudiesByLocale } from "@/data/portfolio-content";
+import { siteUrl } from "@/lib/site";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const base = "https://portfolio-rafael-friedel.vercel.app";
+  const base = siteUrl;
   const now = new Date();
 
   return [

@@ -392,7 +392,7 @@ export const portfolioContent: Record<Locale, PortfolioContent> = {
           description:
             "Evolução e sustentação de sites da Samsung pela Cadastra (Samsung Member, SamShop, Shop e Estudiantes): componentes compartilhados entre canais e customizações de checkout headless.",
           category: "E-commerce corporativo",
-          technologies: ["React.js", "TypeScript", "VTEX IO", "FastStore"],
+          technologies: ["React.js", "TypeScript", "Node.js", "VTEX IO", "Kruzer"],
           image: "/projects/ecommerce-headless-cover.svg",
           note: "Projeto corporativo: detalhes internos omitidos.",
         },
@@ -434,12 +434,13 @@ export const portfolioContent: Record<Locale, PortfolioContent> = {
           model: "Remoto",
           responsibilities: [
             "Evolução e sustentação das plataformas de e-commerce da Samsung.",
-            "Desenvolvimento com React.js, TypeScript e VTEX IO.",
+            "Desenvolvimento com React.js, TypeScript, Node.js e VTEX IO.",
             "Evolução de componentes compartilhados e integrações em checkout headless.",
+            "Atuação com a plataforma de operações de e-commerce Kruzer.",
             "Refatoração de JavaScript para TypeScript e resolução de problemas de performance e consistência de dados.",
             "Participação em code reviews.",
           ],
-          technologies: ["React.js", "TypeScript", "VTEX IO", "FastStore", "APIs REST"],
+          technologies: ["React.js", "TypeScript", "Node.js", "VTEX IO", "Kruzer", "APIs REST"],
         },
         {
           company: "B8one",
@@ -480,9 +481,9 @@ export const portfolioContent: Record<Locale, PortfolioContent> = {
           name: "Estilização",
           items: ["Tailwind CSS", "Styled Components", "Stitches"],
         },
-        { id: "ecommerce", name: "E-commerce", items: ["VTEX IO", "FastStore", "Deco.cx"] },
+        { id: "ecommerce", name: "E-commerce", items: ["VTEX IO", "FastStore", "Deco.cx", "Kruzer"] },
         { id: "backend", name: "Back-End e integrações", items: ["Node.js", "APIs REST"] },
-        { id: "tools", name: "Ferramentas", items: ["Git", "Docker", "Figma", "WordPress"] },
+        { id: "tools", name: "Ferramentas", items: ["Git", "GitHub", "Bitbucket", "Jira", "Docker", "Figma", "WordPress"] },
         {
           id: "personal",
           name: "Em projetos pessoais e acadêmicos",
@@ -651,7 +652,7 @@ export const portfolioContent: Record<Locale, PortfolioContent> = {
           description:
             "Evolution and support of Samsung sites through Cadastra (Samsung Member, SamShop, Shop, and Estudiantes): components shared across channels and headless checkout customizations.",
           category: "Enterprise e-commerce",
-          technologies: ["React.js", "TypeScript", "VTEX IO", "FastStore"],
+          technologies: ["React.js", "TypeScript", "Node.js", "VTEX IO", "Kruzer"],
           image: "/projects/ecommerce-headless-cover.svg",
           note: "Enterprise project: internal details omitted.",
         },
@@ -693,12 +694,13 @@ export const portfolioContent: Record<Locale, PortfolioContent> = {
           model: "Remote",
           responsibilities: [
             "Evolution and support of Samsung's e-commerce platforms.",
-            "Feature development with React.js, TypeScript, and VTEX IO.",
+            "Feature development with React.js, TypeScript, Node.js, and VTEX IO.",
             "Shared component evolution and headless checkout integrations.",
+            "Work with the Kruzer e-commerce operations platform.",
             "JavaScript-to-TypeScript refactoring and troubleshooting of performance and data-consistency issues.",
             "Participation in code reviews.",
           ],
-          technologies: ["React.js", "TypeScript", "VTEX IO", "FastStore", "REST APIs"],
+          technologies: ["React.js", "TypeScript", "Node.js", "VTEX IO", "Kruzer", "REST APIs"],
         },
         {
           company: "B8one",
@@ -739,9 +741,9 @@ export const portfolioContent: Record<Locale, PortfolioContent> = {
           name: "Styling",
           items: ["Tailwind CSS", "Styled Components", "Stitches"],
         },
-        { id: "ecommerce", name: "E-commerce", items: ["VTEX IO", "FastStore", "Deco.cx"] },
+        { id: "ecommerce", name: "E-commerce", items: ["VTEX IO", "FastStore", "Deco.cx", "Kruzer"] },
         { id: "backend", name: "Back-End & Integrations", items: ["Node.js", "REST APIs"] },
-        { id: "tools", name: "Tools", items: ["Git", "Docker", "Figma", "WordPress"] },
+        { id: "tools", name: "Tools", items: ["Git", "GitHub", "Bitbucket", "Jira", "Docker", "Figma", "WordPress"] },
         {
           id: "personal",
           name: "In personal and academic projects",

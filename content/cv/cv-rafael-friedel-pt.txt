@@ -1,20 +1,21 @@
 # RAFAEL FRIEDEL
 Desenvolvedor Front-End | React · TypeScript · VTEX IO
 Blumenau, SC - Brasil | Remoto
-rafafriedel9@gmail.com | linkedin.com/in/rafael-friedel | github.com/rafafriedel | portfolio-rafael-friedel.vercel.app
+rafafriedel9@gmail.com | linkedin.com/in/rafael-friedel | github.com/rafafriedel | portfolio-rafa-86be.vercel.app
 
 ## RESUMO PROFISSIONAL
-Desenvolvedor Front-End com experiência no desenvolvimento, manutenção e evolução de aplicações web, plataformas de e-commerce e soluções corporativas. Atualmente na Cadastra, atuando nas plataformas de e-commerce da Samsung, usadas em diferentes canais de venda. Experiência com React.js, TypeScript, VTEX IO, FastStore e checkout headless, além de componentes reutilizáveis, integração com APIs, refatoração de JavaScript para TypeScript e melhorias de performance e qualidade.
+Desenvolvedor Front-End com experiência no desenvolvimento, manutenção e evolução de aplicações web, plataformas de e-commerce e soluções corporativas. Atualmente na Cadastra, atuando nas plataformas de e-commerce da Samsung, usadas em diferentes canais de venda. Experiência com React.js, TypeScript, Node.js, VTEX IO, FastStore, Deco.cx e checkout headless, além de componentes reutilizáveis, integração com APIs, refatoração de JavaScript para TypeScript e melhorias de performance e qualidade.
 
 ## EXPERIÊNCIA PROFISSIONAL
 
 ### Cadastra — Desenvolvedor Front-End
 @ Novembro/2024 – Atual | Remoto
 - Desenvolvimento, evolução e sustentação das plataformas de e-commerce da Samsung.
-- Desenvolvimento e manutenção de aplicações com React.js, TypeScript e VTEX IO.
+- Desenvolvimento e manutenção de aplicações com React.js, TypeScript, Node.js e VTEX IO.
 - Evolução de componentes compartilhados entre diferentes canais de e-commerce.
 - Desenvolvimento e manutenção de soluções de checkout com integrações e customizações headless.
 - Integração com APIs e serviços externos.
+- Atuação com a plataforma de operações de e-commerce Kruzer.
 - Refatoração de componentes JavaScript para TypeScript.
 - Identificação e resolução de problemas de performance, consistência de dados e comportamento das aplicações.
 - Participação em code reviews e melhorias de qualidade técnica.
@@ -64,10 +65,10 @@ WordPress: Lapefer, Talenses
 ## STACK TECNOLÓGICA
 Front-End: React.js, Next.js, TypeScript, JavaScript, HTML5, CSS3
 Estilização: Tailwind CSS, Styled Components, Stitches
-E-commerce: VTEX IO, FastStore, Deco.cx
+E-commerce: VTEX IO, FastStore, Deco.cx, Kruzer
 Back-End e Integrações: Node.js, APIs REST
 Em projetos pessoais: Java, Spring Boot, Spring Security, PostgreSQL, Express, Prisma, MySQL, Zod, JWT
-Testes e Ferramentas: Vitest, Jest, Testing Library, Git, Docker, Figma, Vite, WordPress
+Testes e Ferramentas: Vitest, Jest, Testing Library, Git, GitHub, Bitbucket, Jira, Docker, Figma, Vite, WordPress
 
 ## FORMAÇÃO
 ### Uniasselvi — Bacharelado em Ciência da Computação (em andamento)
