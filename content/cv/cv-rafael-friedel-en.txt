@@ -15,6 +15,7 @@ Front-End Developer with experience building, maintaining, and evolving web appl
 - Evolving shared components used across multiple e-commerce channels.
 - Developing and maintaining headless checkout customizations and integrations.
 - Integrating external APIs and third-party services.
+- Working with the Kruzer e-commerce operations platform.
 - Refactoring JavaScript components into TypeScript.
 - Troubleshooting performance, data consistency, and application behavior issues.
 - Participating in code reviews and technical quality improvements.
@@ -64,7 +65,7 @@ WordPress: Lapefer, Talenses
 ## TECH STACK
 Front-End: React.js, Next.js, TypeScript, JavaScript, HTML5, CSS3
 Styling: Tailwind CSS, Styled Components, Stitches
-E-commerce: VTEX IO, FastStore, Deco.cx
+E-commerce: VTEX IO, FastStore, Deco.cx, Kruzer
 Back-End & Integrations: Node.js, REST APIs
 In personal projects: Java, Spring Boot, Spring Security, PostgreSQL, Express, Prisma, MySQL, Zod, JWT
 Testing & Tooling: Vitest, Jest, Testing Library, Git, GitHub, Bitbucket, Jira, Docker, Figma, Vite, WordPress
