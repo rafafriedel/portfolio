@@ -1,0 +1,72 @@
+RAFAEL FRIEDEL
+Desenvolvedor Full Stack | Front-End Pleno
+Blumenau, SC - Brasil | Remoto
+
+CONTATO
+E-mail: rafael.friedel.dev@gmail.com
+Telefone: +55 47 99993-6215
+LinkedIn: https://www.linkedin.com/in/rafael-friedel/
+GitHub: https://github.com/Rafael-Friedel-cad
+
+RESUMO PROFISSIONAL
+Desenvolvedor Front-End com experiência no desenvolvimento, manutenção e evolução de aplicações web, plataformas de e-commerce e soluções corporativas.
+Atualmente atua na Cadastra em projetos da Samsung, participando da evolução de aplicações utilizadas em diferentes canais de e-commerce.
+Experiência com React.js, TypeScript, JavaScript, VTEX IO, FastStore e soluções de checkout headless.
+Atuação com componentes reutilizáveis, integração com APIs e serviços externos, refatoração e modernização de aplicações, performance e qualidade.
+
+EXPERIÊNCIA PROFISSIONAL
+
+Cadastra - Desenvolvedor Front-End
+Novembro/2024 - Atual | Remoto
+- Desenvolvimento, evolução e sustentação de plataformas de e-commerce para a Samsung.
+- Desenvolvimento e manutenção de aplicações com React.js, TypeScript e VTEX IO.
+- Evolução de componentes compartilhados entre diferentes canais de e-commerce.
+- Desenvolvimento e manutenção de soluções de checkout com integrações e customizações headless.
+- Integração com APIs e serviços externos.
+- Refatoração de componentes JavaScript para TypeScript.
+- Identificação e resolução de problemas de performance, consistência de dados e comportamento das aplicações.
+- Participação em code reviews e melhorias de qualidade técnica.
+
+ED3 Digital - Desenvolvedor Front-End Pleno
+Junho/2023 - Setembro/2024 | Remoto
+- Desenvolvimento de componentes reutilizáveis com React.js e TypeScript.
+- Implementação de interfaces responsivas a partir de layouts no Figma.
+- Integração com APIs REST e serviços externos.
+- Manutenção e otimização de aplicações em produção.
+- Utilização de Docker em ambientes de desenvolvimento.
+
+B8one - Freelancer Front-End
+Julho/2024 - Novembro/2024 | Remoto
+- Desenvolvimento de lojas utilizando Deco.cx.
+- Criação de componentes reutilizáveis e customizações de interface.
+
+STACK TECNOLÓGICA
+Front-End: React.js, Next.js, TypeScript, JavaScript, HTML5, CSS3
+Estilização: Tailwind CSS, Styled Components, Stitches
+E-commerce: VTEX IO, FastStore, Deco.cx
+Back-End e Integrações: Node.js, APIs REST
+Ferramentas: Git, Docker, Figma, WordPress
+
+FORMAÇÃO
+Uniaselvi — Bacharelado em Ciência da Computação (em andamento)
+
+CURSOS PROFISSIONALIZANTES
+Trybe — Formação Full Stack Web Developer
+- Mais de 1.500 horas em Front-End, Back-End, Ciência da Computação e Soft Skills.
+
+Devs2Blu — Formação Java + Angular
+- Formação com foco em Java, APIs e Angular.
+
+SOFT SKILLS
+- Boa comunicação
+- Resolução de problemas
+- Trabalho em equipe
+- Proatividade
+- Organização
+- Pensamento analítico
+
+IDIOMAS
+- Inglês técnico para leitura de documentação e desenvolvimento.
+
+OBJETIVO
+Atuar como Front-End Engineer em projetos de produto digital e e-commerce de alta escala, com foco em React, TypeScript, arquitetura de aplicações, performance e evolução contínua de soluções em produção.

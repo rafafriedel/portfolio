@@ -1,0 +1,72 @@
+RAFAEL FRIEDEL
+Full Stack Developer | Mid-level Front-End Developer
+Blumenau, SC - Brazil | Remote
+
+CONTACT
+Email: rafael.friedel.dev@gmail.com
+Phone: +55 47 99993-6215
+LinkedIn: https://www.linkedin.com/in/rafael-friedel/
+GitHub: https://github.com/Rafael-Friedel-cad
+
+PROFESSIONAL SUMMARY
+Front-End Engineer with experience building, maintaining, and evolving web applications, e-commerce platforms, and corporate digital solutions.
+Currently working at Cadastra on Samsung projects, supporting the evolution of applications used across multiple e-commerce channels.
+Hands-on experience with React.js, TypeScript, JavaScript, VTEX IO, FastStore, and headless checkout solutions.
+Strong background in reusable components, API integrations, code modernization, and production quality/performance improvements.
+
+PROFESSIONAL EXPERIENCE
+
+Cadastra - Front-End Developer
+November 2024 - Present | Remote
+- Working on development, evolution, and support of Samsung e-commerce platforms.
+- Building and maintaining applications with React.js, TypeScript, and VTEX IO.
+- Evolving shared components used across multiple e-commerce channels.
+- Developing and maintaining headless checkout customizations and integrations.
+- Integrating external APIs and third-party services.
+- Refactoring JavaScript components into TypeScript.
+- Troubleshooting and solving performance, data consistency, and application behavior issues.
+- Participating in code reviews and quality improvements.
+
+ED3 Digital - Mid-level Front-End Developer
+June 2023 - September 2024 | Remote
+- Built reusable components with React.js and TypeScript.
+- Implemented responsive interfaces from Figma layouts.
+- Integrated REST APIs and external services.
+- Maintained and optimized production applications.
+- Used Docker in development environments.
+
+B8one - Front-End Freelancer
+July 2024 - November 2024 | Remote
+- Built complete online stores using Deco.cx.
+- Created reusable components and interface customizations.
+
+TECH STACK
+Front-End: React.js, Next.js, TypeScript, JavaScript, HTML5, CSS3
+Styling: Tailwind CSS, Styled Components, Stitches
+E-commerce: VTEX IO, FastStore, Deco.cx
+Back-End & Integrations: Node.js, REST APIs
+Tooling: Git, Docker, Figma, WordPress
+
+EDUCATION
+Uniaselvi - B.Sc. in Computer Science (in progress)
+
+PROFESSIONAL COURSES
+Trybe - Full Stack Web Developer Program
+- 1,500+ hours in Front-End, Back-End, Computer Science, and Soft Skills.
+
+Devs2Blu - Java + Angular Program
+- Training focused on Java, APIs, and Angular.
+
+SOFT SKILLS
+- Communication
+- Problem solving
+- Teamwork
+- Proactivity
+- Organization
+- Analytical thinking
+
+LANGUAGES
+- English: technical reading proficiency for documentation and development.
+
+CAREER GOAL
+To work as a Front-End Engineer on high-impact product and e-commerce initiatives, focusing on React, TypeScript, application architecture, performance, and continuous evolution of production systems.
